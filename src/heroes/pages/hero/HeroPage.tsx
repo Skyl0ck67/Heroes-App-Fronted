@@ -55,7 +55,7 @@ export const HeroPage = () => {
           <div className="flex flex-col md:flex-row items-center gap-8">
             <div className="relative">
               <img
-                src={`${BASE_URL}images/${data?.image}` || "/placeholder.svg"}
+                src={`${BASE_URL}/images/${data?.image}` || "/placeholder.svg"}
                 alt={data?.alias}
                 width={200}
                 height={200}
